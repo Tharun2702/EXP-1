@@ -1,4 +1,4 @@
-<img width="1280" height="960" alt="WhatsApp Image 2026-11-29 at 3 33 17 PM" src="https://github.com/user-attachments/assets/214454e9-e83e-4859-9f02-d1c1cc6fa7b4" />## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
+/>## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
 | **Name:** | Tharun.R | **Reg. No.:** | 26016280 |
 |---|---|---|---|
@@ -97,7 +97,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 | S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical | | | | | | |
+| Theoritical |100 | 16.68| 27.8| 55.6| 100.05| |
 | Practical | | | | | | |
 
 ## CALCULATIONS
