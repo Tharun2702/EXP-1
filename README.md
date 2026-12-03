@@ -2,7 +2,7 @@
 
 | **Name:** | Tharun.R | **Reg. No.:** | 26016280 |
 |---|---|---|---|
-| **Date:** | 29/11/2026| **Batch / Section:** |2026/AIDS |
+| **Date:** | 29/11/2026| **Batch / Section:** |19EE305|
 
 ---
 
